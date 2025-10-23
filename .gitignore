@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+books.db
+*.db
+.env
+*.sqlite
+/.vscode/
+dist/
+build/
+*.egg-info
